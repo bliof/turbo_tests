@@ -20,9 +20,9 @@ An error occurred while loading #{fixture}.
 \e[31m\e[0m
 \e[31mZeroDivisionError:\e[0m
 \e[31m  divided by 0\e[0m
-\e[36m# #{fixture}:4:in `/'\e[0m
-\e[36m# #{fixture}:4:in `block in <top (required)>'\e[0m
-\e[36m# #{fixture}:1:in `<top (required)>'\e[0m
+\e[36m# #{fixture}:4:in 'Integer#/'\e[0m
+\e[36m# #{fixture}:4:in 'block in <top (required)>'\e[0m
+\e[36m# #{fixture}:1:in '<top (required)>'\e[0m
 ).strip
       }
 
@@ -74,9 +74,9 @@ An error occurred while loading #{fixture}.
 \e[31m\e[0m
 \e[31mZeroDivisionError:\e[0m
 \e[31m  divided by 0\e[0m
-\e[36m# #{fixture}:4:in `/'\e[0m
-\e[36m# #{fixture}:4:in `block in <top (required)>'\e[0m
-\e[36m# #{fixture}:1:in `<top (required)>'\e[0m
+\e[36m# #{fixture}:4:in 'Integer#/'\e[0m
+\e[36m# #{fixture}:4:in 'block in <top (required)>'\e[0m
+\e[36m# #{fixture}:1:in '<top (required)>'\e[0m
 ).strip
       }
 
@@ -136,9 +136,9 @@ An error occurred while loading #{fixture}.
       expect($?.exitstatus).to eql(1)
 
       [
-        "undefined method `[]' for nil",
+        "undefined method '[]' for nil",
         'it("fails") { expect(nil[:key]).to eql("value") }',
-        "# #{fixture}:2:in `block (2 levels) in <top (required)>'",
+        "# #{fixture}:2:in 'block (2 levels) in <top (required)>'",
         "1 example, 1 failure",
       ].each do |part|
         expect(output).to include(part)
